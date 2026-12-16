@@ -1,0 +1,11 @@
+"Item","Value"
+"Input_N",15000
+"Excluded_N",0
+"Analysis_N",15000
+"Duplicate_rows_removed",0
+"Hospital_column_available",1
+"Gender_invalid_or_missing",0
+"Age_missing_nonfinite",0
+"Age_outside_20_79",0
+"CYSC_missing_nonfinite",0
+"CYSC_nonpositive",0
